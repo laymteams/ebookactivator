@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.header,
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fff;
+    color: #333;
+}
+
+#downloadSection {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#bookForm label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+#bookForm input[type=text],
+#bookForm button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 1em;
+}
+
+#bookForm button {
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    transition: all 0.3s ease-in-out;
+}
+
+#bookForm button:hover {
+    background-color: #3E8E41;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+}
